@@ -1,6 +1,6 @@
 import os
 
-NUM_DAYS = 25
+NUM_DAYS = 12
 
 PKG_NAME = "AdventOfCode"
 GITKEEP_FILE_NAME = ".gitkeep"
