@@ -23,12 +23,7 @@ classifiers = [
   "Programming Language :: Python :: Implementation :: CPython",
   "Programming Language :: Python :: Implementation :: PyPy",
 ]
-dependencies = [
-  "rich~=14.2.0",
-  "numpy~=2.3.4",
-  "pandas~=2.3.3",
-  "pulp~=2.9.0",
-]
+dependencies = []
 
 [project.urls]
 Documentation = "https://github.com/jude253/AdventOfCode#readme"
@@ -40,11 +35,10 @@ path = "src/advent_of_code/__about__.py"
 
 [tool.hatch.envs.default]
 path = ".venv"
-python = "pypy"
+python = "3.13"
 extra-dependencies = [
   "mypy==1.18.2",
   "ruff==0.14.3",
-  "pygame-ce~=2.5.6",
 ]
 
 [tool.hatch.envs.default.scripts]
